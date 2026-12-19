@@ -1,0 +1,462 @@
+*{box-sizing:border-box}:root{color-scheme:dark;--bg:#090609;--pink:#f08ab0;--text:#f8edf2;--muted:#bdaab4;--line:rgba(240,138,176,.2)}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#28101f 0%,#100911 36%,var(--bg) 76%);color:var(--text);font-family:"Vazirmatn",Tahoma,sans-serif;overflow-x:hidden}.ambient{position:fixed;pointer-events:none;z-index:0;border-radius:50%;filter:blur(90px);opacity:.14}.ambient-one{width:280px;height:280px;background:#d83d79;top:15%;right:-150px}.ambient-two{width:260px;height:260px;background:#8b2a5a;bottom:8%;left:-150px}.topbar{height:68px;max-width:1120px;margin:auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;position:relative;z-index:2}.brand{font-family:Georgia,serif;font-size:21px;font-weight:bold;letter-spacing:2px;color:#f8edf2;text-decoration:none;direction:ltr}.brand span{color:var(--pink);font-size:16px;margin:0 5px}.music-button{border:1px solid var(--line);background:rgba(255,255,255,.045);color:#f7dce7;border-radius:30px;padding:9px 16px;font:500 12px "Vazirmatn",sans-serif;cursor:pointer;transition:.25s}.music-button:hover{background:rgba(240,138,176,.13);border-color:rgba(240,138,176,.5)}.music-icon{font-size:17px;margin-left:7px;color:var(--pink)}.page-shell{position:relative;z-index:1;width:min(100% - 32px,780px);margin:0 auto;padding:34px 0 24px}.intro{text-align:center}.eyebrow{font-size:12px;color:#d9a8bd}.tiny-heart{color:var(--pink);margin-left:7px}h1{font-size:clamp(38px,8vw,64px);font-weight:700;margin:14px 0 4px;line-height:1.35}h1 span{color:var(--pink);text-shadow:0 0 28px rgba(240,138,176,.3)}.intro-subtitle{color:var(--muted);font-size:14px;font-weight:300;margin:8px 0 28px}.portrait-frame{position:relative;width:min(100%,520px);margin:0 auto 34px;padding:9px;border-radius:20px;background:linear-gradient(135deg,rgba(240,138,176,.55),rgba(255,255,255,.06) 45%,rgba(201,76,120,.5));box-shadow:0 18px 70px rgba(0,0,0,.45),0 0 35px rgba(201,76,120,.12)}.portrait-glow{position:absolute;inset:18px;border-radius:14px;box-shadow:0 0 35px rgba(240,138,176,.22);pointer-events:none}.portrait{display:block;width:100%;height:auto;max-height:300px;object-fit:cover;object-position:center 50%;border-radius:13px;filter:grayscale(100%) contrast(1.04);position:relative}.portrait-caption{position:absolute;bottom:17px;left:20px;direction:ltr;font:italic 12px Georgia,serif;letter-spacing:1px;color:#fff;text-shadow:0 2px 8px #000}.letter-card{max-width:660px;margin:0 auto;padding:28px clamp(20px,5vw,46px) 25px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,rgba(39,18,32,.88),rgba(17,10,17,.92));box-shadow:0 20px 70px rgba(0,0,0,.24)}.letter-top{display:flex;align-items:center;justify-content:center;gap:14px;color:#d78ba8;font-size:11px;letter-spacing:1px}.letter-top span{color:var(--pink)}.letter-card h2{font-size:22px;color:#f3a5c1;margin:24px 0 12px}.letter-copy{font-size:14px;line-height:2.25;color:#e3d5dc;font-weight:300}.letter-copy p{margin:0 0 13px}.letter-copy strong{color:#f3a5c1;font-weight:600}.letter-copy .final-line{color:#f6c2d4;font-weight:500;margin-top:18px}.signature{border-top:1px solid rgba(240,138,176,.13);padding-top:17px;margin-top:20px;color:#cbb6c1;font-size:13px}.signature b{color:var(--pink);font-size:16px;margin-right:5px}.since-section{text-align:center;padding:56px 10px 24px}.since-kicker{color:#d78ba8;font-size:11px}.since-section h2{font-size:clamp(17px,4vw,23px);font-weight:500;margin:10px 0 22px}.counter{display:flex;justify-content:center;gap:12px;direction:ltr}.counter-unit{min-width:92px;padding:15px 10px 12px;border:1px solid var(--line);border-radius:15px;background:rgba(255,255,255,.035);display:flex;flex-direction:column;gap:2px}.counter-unit strong{font:500 clamp(23px,5vw,34px) Georgia,serif;color:#f3a5c1;font-variant-numeric:tabular-nums}.counter-unit span{font-size:11px;color:var(--muted);direction:rtl}.counter-note{font-size:11px;color:#927d89;margin-top:17px}.heart-section{text-align:center;padding:25px 0 0}.heart-heading{font-size:13px;color:#dba2b8}#loveHeart{width:min(100%,420px);height:300px;margin:0 auto;position:relative}#garden{width:100%;height:100%;display:block}.heart-signoff{font:600 13px Georgia,serif;letter-spacing:3px;direction:ltr;color:#dcb9c8;margin-top:-3px}.heart-signoff span,footer span{color:var(--pink)}footer{text-align:center;color:#806b77;font-size:10px;padding:35px 0 8px}@media(max-width:520px){.topbar{height:60px;padding:0 17px}.page-shell{width:calc(100% - 28px);padding-top:26px}.intro-subtitle{font-size:12px;margin-bottom:23px}.portrait-frame{padding:6px;border-radius:15px;margin-bottom:27px}.portrait{max-height:230px;border-radius:10px}.letter-card{border-radius:17px;padding:23px 19px}.letter-copy{font-size:13px;line-height:2.15}.since-section{padding-top:43px}.counter{gap:7px}.counter-unit{min-width:0;flex:1;padding:13px 3px 10px;border-radius:12px}.counter-unit strong{font-size:25px}.counter-unit span{font-size:10px}#loveHeart{height:260px}.music-button{padding:8px 12px}}
+
+/* Heart-shaped anniversary timer */
+.heart-section{text-align:center;padding:46px 0 8px}
+.heart-heading{font-size:14px;color:#e5a0ba;margin-bottom:8px}
+.heart-timer-wrap{position:relative;width:min(100%,480px);height:390px;margin:0 auto;display:grid;place-items:center}
+.heart-shape{position:absolute;width:235px;height:235px;top:78px;left:50%;transform:translateX(-50%) rotate(-45deg);border-radius:24px;background:linear-gradient(145deg,#8f244f,#d94e7e 55%,#f18bb0);box-shadow:0 0 28px rgba(224,76,126,.38),0 0 85px rgba(201,76,120,.2)}
+.heart-shape:before,.heart-shape:after{content:"";position:absolute;width:235px;height:235px;border-radius:50%;background:inherit}
+.heart-shape:before{top:-117px;left:0}
+.heart-shape:after{top:0;left:117px}
+.heart-timer-content{position:relative;z-index:1;width:min(82%,340px);margin-top:20px;text-align:center}
+.timer-title{font-size:13px;color:#fff0f5;text-shadow:0 1px 5px rgba(65,0,25,.5);margin-bottom:13px}
+.heart-timer-content .counter{gap:6px;justify-content:center}
+.heart-timer-content .counter-unit{min-width:0;flex:1;padding:10px 4px 8px;border:1px solid rgba(255,255,255,.32);background:rgba(38,5,20,.36);border-radius:11px;backdrop-filter:blur(4px)}
+.heart-timer-content .counter-unit strong{font:600 clamp(19px,4vw,27px) "Vazirmatn",sans-serif;color:#fff;font-variant-numeric:tabular-nums}
+.heart-timer-content .counter-unit span{font-size:10px;color:#ffe1eb}
+.timer-date{font-size:11px;color:#ffe1eb;margin-top:12px;text-shadow:0 1px 5px rgba(65,0,25,.5)}
+.heart-section .counter-note{margin-top:-3px}
+.secret-section{display:flex;align-items:center;justify-content:center;gap:10px;color:#a98d9b;font-size:11px;margin:20px auto 4px}
+.secret-heart{width:37px;height:37px;border:1px solid rgba(240,138,176,.3);border-radius:50%;background:rgba(240,138,176,.08);color:#e77da4;font-size:20px;cursor:pointer;box-shadow:0 0 0 rgba(240,138,176,0);transition:transform .25s,box-shadow .25s,background .25s}
+.secret-heart:hover,.secret-heart:focus-visible{transform:scale(1.13);background:rgba(240,138,176,.18);box-shadow:0 0 22px rgba(240,138,176,.25);outline:none}
+.photo-modal{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:22px;background:rgba(5,2,5,.88);backdrop-filter:blur(9px);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+.photo-modal.is-open{opacity:1;visibility:visible}
+.modal-card{width:min(92vw,480px);padding:12px;border:1px solid rgba(240,138,176,.35);border-radius:18px;background:#1a0d17;box-shadow:0 18px 70px rgba(0,0,0,.55);transform:translateY(12px) scale(.98);transition:transform .25s}
+.photo-modal.is-open .modal-card{transform:translateY(0) scale(1)}
+.modal-card img{display:block;width:100%;height:auto;max-height:70vh;object-fit:contain;border-radius:10px}
+.modal-caption{text-align:center;color:#f2b5cb;font-size:12px;padding:7px 4px 12px}
+.modal-close{position:absolute;top:18px;left:20px;width:42px;height:42px;border:1px solid rgba(255,255,255,.25);border-radius:50%;background:rgba(255,255,255,.08);color:white;font-size:28px;line-height:1;cursor:pointer}
+body.modal-open{overflow:hidden}
+@media(max-width:520px){.heart-section{padding-top:36px}.heart-timer-wrap{height:340px}.heart-shape{width:195px;height:195px;top:73px}.heart-shape:before,.heart-shape:after{width:195px;height:195px}.heart-shape:before{top:-97px}.heart-shape:after{left:97px}.heart-timer-content{width:82%;margin-top:18px}.heart-timer-content .counter{gap:4px}.heart-timer-content .counter-unit{padding:8px 2px 7px}.heart-timer-content .counter-unit strong{font-size:20px}.heart-timer-content .counter-unit span{font-size:9px}}
+
+/* Floral animated heart frame with the live counter in its center */
+.heart-timer-wrap{height:430px;width:min(100%,620px);position:relative;display:grid;place-items:center;margin:0 auto}
+.heart-shape{display:none!important}
+.flower-heart{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.heart-timer-content{width:min(66%,390px);margin:0;transform:translateY(-3px);z-index:2}
+.timer-title{font-family:Georgia,serif;font-size:clamp(17px,3vw,23px);color:#f4c4d2;text-shadow:0 2px 12px rgba(0,0,0,.8);margin-bottom:13px}
+.heart-timer-content .counter{gap:7px;direction:ltr}
+.heart-timer-content .counter-unit{padding:5px 3px 4px;border:0;background:transparent;backdrop-filter:none;border-radius:0;box-shadow:none}
+.heart-timer-content .counter-unit strong{font:500 clamp(20px,4vw,31px) Georgia,serif;color:#f8e9ee;text-shadow:0 2px 9px #160711}
+.heart-timer-content .counter-unit span{font-family:Georgia,serif;font-size:11px;color:#e9cbd6;text-shadow:0 1px 5px #160711}
+.timer-date{font-family:Georgia,serif;font-size:12px;color:#efc5d2;margin-top:8px}
+.heart-section .counter-note{margin-top:-14px;color:#c69aaa}
+@media(max-width:520px){
+ .heart-timer-wrap{height:350px;width:100%}
+ .heart-timer-content{width:69%;transform:translateY(-1px)}
+ .heart-timer-content .counter{gap:2px}
+ .heart-timer-content .counter-unit strong{font-size:clamp(17px,5vw,24px)}
+ .heart-timer-content .counter-unit span{font-size:9px}
+ .timer-title{font-size:16px;margin-bottom:8px}
+ .timer-date{font-size:10px;margin-top:5px}
+}
+
+/* Refined typography and a balanced timer layout */
+body, button, input { font-family:"Estedad","Vazirmatn",Tahoma,sans-serif; }
+.intro h1, .letter-card h2, .since-section h2, .heart-heading {
+  font-family:"Estedad","Vazirmatn",Tahoma,sans-serif;
+  letter-spacing:-.35px;
+}
+.intro-subtitle, .letter-copy, .signature, .counter-note, footer {
+  font-family:"Estedad","Vazirmatn",Tahoma,sans-serif;
+}
+.heart-timer-wrap {
+  height:460px;
+  width:min(100%,650px);
+  overflow:visible;
+}
+.flower-heart { overflow:visible; }
+.heart-timer-content {
+  width:min(76%,300px);
+  margin:0;
+  padding:18px 17px 15px;
+  border:1px solid rgba(255,218,231,.18);
+  border-radius:22px;
+  background:linear-gradient(145deg,rgba(30,13,25,.76),rgba(12,7,13,.64));
+  box-shadow:0 12px 38px rgba(0,0,0,.24),inset 0 1px 0 rgba(255,255,255,.07);
+  backdrop-filter:blur(8px);
+  -webkit-backdrop-filter:blur(8px);
+  transform:translateY(-2px);
+}
+.timer-title {
+  font-family:"Estedad","Vazirmatn",Tahoma,sans-serif;
+  font-size:17px;
+  font-weight:600;
+  color:#ffe0eb;
+  margin:0 0 13px;
+  text-shadow:0 2px 12px rgba(0,0,0,.5);
+}
+.heart-timer-content .counter {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  direction:ltr;
+  gap:9px;
+  width:100%;
+  max-width:248px;
+  margin:0 auto;
+}
+.heart-timer-content .counter-unit {
+  min-width:0;
+  padding:9px 5px 8px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:1px;
+  border:1px solid rgba(246,190,211,.23);
+  border-radius:13px;
+  background:linear-gradient(145deg,rgba(255,226,237,.10),rgba(201,76,120,.08));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.06);
+}
+.heart-timer-content .counter-unit strong {
+  display:block;
+  font-family:"Playfair Display","Estedad",serif;
+  font-size:clamp(24px,4.2vw,31px);
+  line-height:1.2;
+  font-weight:500;
+  color:#fff5f8;
+  text-shadow:0 2px 10px rgba(0,0,0,.35);
+  font-variant-numeric:tabular-nums;
+}
+.heart-timer-content .counter-unit span {
+  font-family:"Estedad","Vazirmatn",Tahoma,sans-serif;
+  font-size:10px;
+  line-height:1.5;
+  color:#eac8d5;
+}
+.timer-date {
+  font-family:"Estedad","Vazirmatn",Tahoma,sans-serif;
+  font-size:11px;
+  font-weight:400;
+  color:#e9bfd0;
+  margin-top:12px;
+}
+.heart-section .counter-note {
+  margin-top:-7px;
+  font-size:11px;
+  color:#cba5b5;
+}
+.secret-section {
+  font-family:"Estedad","Vazirmatn",Tahoma,sans-serif;
+}
+@media(max-width:520px) {
+  .heart-timer-wrap { height:380px; width:100%; }
+  .heart-timer-content {
+    width:min(78%,270px);
+    padding:14px 12px 12px;
+    border-radius:18px;
+  }
+  .timer-title { font-size:15px; margin-bottom:10px; }
+  .heart-timer-content .counter { gap:7px; max-width:220px; }
+  .heart-timer-content .counter-unit { padding:7px 3px 6px; border-radius:11px; }
+  .heart-timer-content .counter-unit strong { font-size:23px; }
+  .heart-timer-content .counter-unit span { font-size:9px; }
+  .timer-date { font-size:10px; margin-top:9px; }
+  .heart-section .counter-note { margin-top:-4px; font-size:10px; }
+}
+
+/* Final composition: the complete timer stays inside the floral heart */
+.heart-section{
+  text-align:center;
+  padding:42px 0 8px;
+  position:relative;
+  isolation:isolate;
+}
+.heart-heading{
+  margin:0 auto 2px;
+  color:#e7b5c7;
+  font-family:"Estedad","Vazirmatn",Tahoma,sans-serif;
+  font-size:13px;
+  font-weight:400;
+  letter-spacing:.1px;
+}
+.heart-timer-wrap{
+  width:min(100%,650px);
+  height:490px;
+  margin:0 auto;
+  position:relative;
+  display:grid;
+  place-items:center;
+  overflow:visible;
+}
+.flower-heart{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  z-index:0;
+  pointer-events:none;
+}
+.heart-timer-content{
+  position:relative;
+  z-index:2;
+  width:270px;
+  max-width:66%;
+  margin:0;
+  padding:17px 18px 15px;
+  transform:translateY(-1px);
+  border:1px solid rgba(255,215,230,.2);
+  border-radius:21px;
+  background:linear-gradient(145deg,rgba(24,12,22,.91),rgba(12,7,13,.88));
+  box-shadow:0 12px 34px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.07),0 0 24px rgba(224,112,151,.07);
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+}
+.timer-title{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:7px;
+  margin:0 0 12px;
+  color:#f6d5e0;
+  font-family:"Estedad","Vazirmatn",Tahoma,sans-serif;
+  font-size:14px;
+  line-height:1.8;
+  font-weight:600;
+  text-shadow:none;
+}
+.timer-rose{
+  color:#ee9ab7;
+  font-size:17px;
+  line-height:1;
+}
+.heart-timer-content .counter{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:8px;
+  width:100%;
+  max-width:220px;
+  margin:0 auto;
+  direction:ltr;
+}
+.heart-timer-content .counter-unit{
+  min-width:0;
+  min-height:62px;
+  padding:8px 4px 6px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:1px;
+  border:1px solid rgba(239,170,194,.19);
+  border-radius:12px;
+  background:linear-gradient(145deg,rgba(255,224,237,.075),rgba(197,74,119,.075));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.045);
+}
+.heart-timer-content .counter-unit strong{
+  display:block;
+  color:#fff3f7;
+  font-family:"Playfair Display","Estedad",serif;
+  font-size:27px;
+  line-height:1.12;
+  font-weight:500;
+  letter-spacing:.2px;
+  font-variant-numeric:tabular-nums;
+  text-shadow:0 2px 8px rgba(0,0,0,.28);
+}
+.heart-timer-content .counter-unit span{
+  color:#dcb9c8;
+  font-family:"Estedad","Vazirmatn",Tahoma,sans-serif;
+  font-size:10px;
+  line-height:1.5;
+}
+.timer-date{
+  margin-top:11px;
+  color:#d9aabb;
+  font-family:"Estedad","Vazirmatn",Tahoma,sans-serif;
+  font-size:10px;
+  line-height:1.7;
+}
+.heart-section .counter-note{
+  position:relative;
+  z-index:1;
+  display:block;
+  width:fit-content;
+  max-width:calc(100% - 30px);
+  margin:16px auto 0;
+  padding:7px 15px;
+  border:1px solid rgba(240,138,176,.13);
+  border-radius:30px;
+  background:rgba(22,11,19,.78);
+  color:#d5a5b8;
+  font-family:"Estedad","Vazirmatn",Tahoma,sans-serif;
+  font-size:11px;
+  line-height:1.8;
+  box-shadow:0 5px 18px rgba(0,0,0,.12);
+}
+.secret-section{
+  margin:20px auto 4px;
+  font-family:"Estedad","Vazirmatn",Tahoma,sans-serif;
+}
+@media(max-width:520px){
+  .heart-section{padding-top:32px}
+  .heart-timer-wrap{height:390px;width:100%}
+  .heart-timer-content{
+    width:250px;
+    max-width:69%;
+    padding:13px 12px 12px;
+    border-radius:17px;
+  }
+  .timer-title{font-size:12px;margin-bottom:9px}
+  .heart-timer-content .counter{gap:6px;max-width:205px}
+  .heart-timer-content .counter-unit{min-height:54px;padding:6px 3px 5px;border-radius:10px}
+  .heart-timer-content .counter-unit strong{font-size:23px}
+  .heart-timer-content .counter-unit span{font-size:9px}
+  .timer-date{font-size:9px;margin-top:8px}
+  .heart-section .counter-note{margin-top:13px;font-size:10px}
+  .secret-section{margin-top:17px}
+}
+
+/* Position the entire timer card in the actual open center of the floral outline.
+   The heart outline's visual center is lower than the canvas center. */
+.heart-timer-wrap {
+  height: 490px !important;
+  position: relative !important;
+}
+.heart-timer-content {
+  position: absolute !important;
+  left: 50% !important;
+  top: 57% !important;
+  transform: translate(-50%, -50%) !important;
+  margin: 0 !important;
+  z-index: 3 !important;
+  width: 260px !important;
+  max-width: 62% !important;
+}
+.heart-timer-content .counter {
+  width: 100% !important;
+  max-width: 216px !important;
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 7px !important;
+}
+.heart-timer-content .counter-unit {
+  min-height: 53px !important;
+  padding: 6px 3px !important;
+}
+.heart-timer-content .counter-unit strong {
+  font-size: 24px !important;
+}
+.heart-timer-content .timer-date {
+  margin-top: 8px !important;
+}
+.heart-section .counter-note {
+  margin: 8px auto 0 !important;
+  position: relative !important;
+  z-index: 4 !important;
+}
+@media (max-width: 520px) {
+  .heart-timer-wrap {
+    height: 390px !important;
+  }
+  .heart-timer-content {
+    top: 57% !important;
+    width: 235px !important;
+    max-width: 61% !important;
+    padding: 11px 10px !important;
+  }
+  .heart-timer-content .counter {
+    max-width: 195px !important;
+    gap: 5px !important;
+  }
+  .heart-timer-content .counter-unit {
+    min-height: 47px !important;
+    padding: 5px 2px !important;
+  }
+  .heart-timer-content .counter-unit strong {
+    font-size: 21px !important;
+  }
+}
+
+/* Compact single-line anniversary timer, kept fully within the heart outline */
+.heart-timer-wrap {
+  height: 490px !important;
+  width: min(100%, 650px) !important;
+  position: relative !important;
+}
+.heart-timer-content {
+  position: absolute !important;
+  left: 50% !important;
+  top: 49% !important;
+  transform: translate(-50%, -50%) !important;
+  width: min(390px, 72%) !important;
+  max-width: 390px !important;
+  padding: 14px 14px 11px !important;
+  border-radius: 17px !important;
+  z-index: 4 !important;
+  background: rgba(20, 10, 18, .86) !important;
+  border: 1px solid rgba(239, 177, 200, .22) !important;
+  box-shadow: 0 8px 26px rgba(0,0,0,.24), inset 0 1px 0 rgba(255,255,255,.05) !important;
+}
+.timer-title {
+  font-size: 13px !important;
+  margin: 0 0 8px !important;
+  line-height: 1.5 !important;
+}
+.heart-timer-content .counter {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  justify-content: space-between !important;
+  align-items: stretch !important;
+  gap: 5px !important;
+  width: 100% !important;
+  max-width: none !important;
+  direction: ltr !important;
+}
+.heart-timer-content .counter-unit {
+  flex: 1 1 0 !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  padding: 7px 2px 6px !important;
+  border-radius: 10px !important;
+  gap: 2px !important;
+}
+.heart-timer-content .counter-unit strong {
+  font-size: clamp(18px, 3.2vw, 25px) !important;
+  line-height: 1.1 !important;
+}
+.heart-timer-content .counter-unit span {
+  font-size: 9px !important;
+  line-height: 1.35 !important;
+}
+.timer-date {
+  margin-top: 7px !important;
+  font-size: 9px !important;
+  line-height: 1.4 !important;
+}
+.heart-section .counter-note {
+  margin: 12px auto 0 !important;
+}
+@media (max-width: 520px) {
+  .heart-timer-wrap {
+    height: 390px !important;
+  }
+  .heart-timer-content {
+    top: 49% !important;
+    width: 76% !important;
+    max-width: 350px !important;
+    padding: 11px 9px 9px !important;
+    border-radius: 14px !important;
+  }
+  .timer-title {
+    font-size: 11px !important;
+    margin-bottom: 6px !important;
+  }
+  .heart-timer-content .counter {
+    gap: 3px !important;
+  }
+  .heart-timer-content .counter-unit {
+    padding: 6px 1px 5px !important;
+    border-radius: 8px !important;
+  }
+  .heart-timer-content .counter-unit strong {
+    font-size: clamp(16px, 4.5vw, 22px) !important;
+  }
+  .heart-timer-content .counter-unit span {
+    font-size: 8px !important;
+  }
+  .timer-date {
+    font-size: 8px !important;
+    margin-top: 6px !important;
+  }
+}
